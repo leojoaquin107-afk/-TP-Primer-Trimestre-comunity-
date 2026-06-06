@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="../ejr3-tpn3-comunity/ejr3-tpn3-comunity.csproj" Id="2d5ba653-9fc5-469b-9647-480f51aeeec3" />
+  <Project Path="../ejr4-tn4-comunity/ejr4-tn4-comunity.csproj" Id="534d8c00-861b-49d3-8df2-fe3562e36188" />
+  <Project Path="../ejr5-tpn3-comunity/ejr5-tpn3-comunity.csproj" Id="719252cd-9af6-46f8-b271-d07652de8914" />
+  <Project Path="../ejr6-tp3-comunity/ejr6-tp3-comunity.csproj" Id="bac9acff-aa02-4210-9892-8443bf2ae0c9" />
+  <Project Path="../ejr7-tpn3-comunity/ejr7-tpn3-comunity.csproj" Id="e8f87e2d-abc8-4514-9cb4-c44a2e385e1d" />
+  <Project Path="../tp3-ejercicio1/tp3-ejercicio1.csproj" Id="96dfaadb-dede-4e24-832e-7933c79972f8" />
+  <Project Path="../tp3-ejercicio2/tp3-ejercicio2.csproj" Id="792b3eaf-57e3-42d9-b66f-8a5d5a582e02" />
+  <Project Path="ejercicio1r.csproj" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../ejr3-tpn2-comunity/ejr3-tpn2-comunity.csproj" Id="d8d152c1-da1e-488b-be7a-73e9e95c54cf" />
+  <Project Path="../ejr4-tn2-comunity/ejr4-tn2-comunity.csproj" Id="e7803d29-c89b-4aba-b5c7-3cd814e81ddd" />
+  <Project Path="../ejr5-tpn2-comunity/ejr5-tpn2-comunity.csproj" Id="b92a37f5-bb00-45b8-ad1e-c21b2f770180" />
+  <Project Path="ej1-tp2-comunity/ej1-tp2-comunity.csproj" />
+  <Project Path="ej2-tp2-comunity/ej2-tp2-comunity.csproj" Id="30039b1b-4a35-4d39-a0d1-dfb964e452ad" />
+</Solution>
